@@ -40,6 +40,7 @@ const Search: React.FC<SearchProps> = ({ selectedItem }) => {
           { id: 1, title: `结果包含 "${searchQuery}"`, description: '这是第一个搜索结果' },
           { id: 2, title: `另一个 "${searchQuery}" 相关结果`, description: '这是第二个搜索结果' },
           { id: 3, title: `"${searchQuery}" 的相关内容`, description: '这是第三个搜索结果' },
+          { id: 4, title: `"${searchQuery}" 的相关内容`, description: '这是第四个搜索结果' },
         ] : [];
         
         setResults(mockResults);
